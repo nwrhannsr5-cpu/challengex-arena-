@@ -7,6 +7,7 @@ const items = [
   { to: "/challenges", icon: Trophy, label: "Challenges" },
   { to: "/leaderboard", icon: Medal, label: "Leaderboard" },
   { to: "/rooms", icon: Users, label: "Rooms" },
+  { to: "/feed", icon: Users, label: "Feed" },
   { to: "/profile", icon: User, label: "Profile" },
 ];
 
